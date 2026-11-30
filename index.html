@@ -2,10 +2,27 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Welkom op mijn website</title>
+    <title>Title</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>mijn huis is erg duur</h1>
-<p>mijn computer niet </p>
+<div class="dex">
+    <p>Call your Pokémon!</p>
+    <div id="searchbar" class="box small">
+        <input type="text" id="query">
+        <button id="searchbutton">search</button>
+    </div>
+    <div id="answer" class="box big"></div>
+    <audio
+            src="https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/"
+            id="myPlayer"
+            preload="auto"
+
+            controls>
+    </audio></div>
+
+
+
+<script src="script.js"></script>
 </body>
 </html>
